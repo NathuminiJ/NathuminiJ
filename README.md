@@ -20,7 +20,14 @@ I enjoy learning new technologies, experimenting with different development appr
 
 ## 🌐 Connect With Me
 
-\<p align="left"> \<a href="[https://www.linkedin.com/in/nathumini-jayathilake](https://www.linkedin.com/in/nathumini-jayathilake)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/NathuminiJ](https://github.com/NathuminiJ)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/nathumini-jayathilake">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/NathuminiJ">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -28,33 +35,33 @@ I enjoy learning new technologies, experimenting with different development appr
 
 ### 🌐 Frontend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+</p>
 
 ### ⚙️ Backend Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=php,cs,python,nodejs,nestjs,laravel,express](https://skillicons.dev/icons?i=php,cs,python,nodejs,nestjs,laravel,express)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,cs,python,nodejs,nestjs,laravel,express" />
+</p>
 
 ### 📱 Mobile Development
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio](https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio" />
+</p>
 
 ### 🗄️ Databases
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,prisma](https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,prisma)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,prisma" />
+</p>
 
 ### 🤖 Data Science & AI
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch](https://skillicons.dev/icons?i=python,tensorflow,pytorch)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+</p>
 
 - Data Analysis & Visualization
 - Exploratory Data Analysis
@@ -63,7 +70,9 @@ I enjoy learning new technologies, experimenting with different development appr
 
 ### 🔌 IoT & Hardware
 
-\<p> \<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi](https://skillicons.dev/icons?i=arduino,raspberrypi)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+</p>
 
 - ESP32
 - Sensor Integration
@@ -71,35 +80,30 @@ I enjoy learning new technologies, experimenting with different development appr
 
 ### 🧰 Tools & Platforms
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,vercel,aws](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,vercel,aws)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,vercel,aws" />
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NathuminiJ&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NathuminiJ&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=NathuminiJ&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=NathuminiJ\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=NathuminiJ&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=NathuminiJ\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=NathuminiJ&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=NathuminiJ\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=NathuminiJ&theme=tokyonight&hide_border=true" />
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=NathuminiJ&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=NathuminiJ\&theme=tokyo-night\&hide_border=true)" width="100%" />
-
-\</div>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NathuminiJ&theme=tokyo-night&hide_border=true" width="100%" />
+</div>
 
 ---
 
@@ -130,13 +134,10 @@ I believe in continuous learning, sharing knowledge, collaborating with others, 
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ✨ Learning. Building. Innovating.
 
-\<img src="[https://komarev.com/ghpvc/?username=NathuminiJ&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=NathuminiJ\&style=flat-square\&color=blue)" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=NathuminiJ&style=flat-square&color=blue" alt="Profile Views" />
 
-\</div>
-
-\<!-- Profile README for NathuminiJ -->
-
+</div>
