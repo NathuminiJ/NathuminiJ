@@ -128,8 +128,6 @@ I believe in continuous learning, sharing knowledge, collaborating with others, 
 
 ## 🔗 Other Links
 
-🌐 **Portfolio:** [Visit My Portfolio](ADD_YOUR_PORTFOLIO_URL_HERE)
-
 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nathumini-jayathilake)
 
 ---
