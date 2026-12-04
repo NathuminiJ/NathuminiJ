@@ -136,6 +136,4 @@ I believe in continuous learning, sharing knowledge, collaborating with others, 
 
 ### ✨ Learning. Building. Innovating.
 
-<img src="https://komarev.com/ghpvc/?username=NathuminiJ&style=flat-square&color=blue" alt="Profile Views" />
-
 </div>
