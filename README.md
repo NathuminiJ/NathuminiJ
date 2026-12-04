@@ -90,13 +90,14 @@ I enjoy learning new technologies, experimenting with different development appr
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=NathuminiJ&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NathuminiJ&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180" width="49%" src="https://github-stats-extended.vercel.app/api?username=NathuminiJ&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" />
+  <img height="180" width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NathuminiJ&layout=compact&theme=tokyonight&hide_border=true&hide_title=true" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=NathuminiJ&theme=tokyonight&hide_border=true" />
-</div>
+  <img width="60%" src="https://streak-stats.demolab.com?user=NathuminiJ&theme=tokyonight&hide_border=true&card_width=600" />
 </div>
 
 ---
