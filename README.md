@@ -99,10 +99,10 @@ I enjoy learning new technologies, experimenting with different development appr
 
 ---
 
-## 📈 Contribution Activity
+📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NathuminiJ&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NathuminiJ&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
 </div>
 
 ---
