@@ -22,10 +22,10 @@ I enjoy learning new technologies, experimenting with different development appr
 
 <p align="left">
   <a href="https://www.linkedin.com/in/nathumini-jayathilake">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/NathuminiJ">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -36,31 +36,31 @@ I enjoy learning new technologies, experimenting with different development appr
 ### 🌐 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Technologies" />
 </p>
 
 ### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,cs,python,nodejs,nestjs,laravel,express" />
+  <img src="https://skillicons.dev/icons?i=php,cs,python,nodejs,nestjs,laravel,express" alt="Backend Technologies" />
 </p>
 
 ### 📱 Mobile Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=kotlin,flutter,dart,androidstudio" alt="Mobile Technologies" />
 </p>
 
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,prisma" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,firebase,prisma" alt="Databases" />
 </p>
 
 ### 🤖 Data Science & AI
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" alt="Data Science and AI" />
 </p>
 
 - Data Analysis & Visualization
@@ -71,7 +71,7 @@ I enjoy learning new technologies, experimenting with different development appr
 ### 🔌 IoT & Hardware
 
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" alt="IoT Technologies" />
 </p>
 
 - ESP32
@@ -81,31 +81,33 @@ I enjoy learning new technologies, experimenting with different development appr
 ### 🧰 Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,vercel,aws" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,postman,vercel,aws" alt="Tools and Platforms" />
 </p>
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180" width="49%" src="https://github-stats-extended.vercel.app/api?username=NathuminiJ&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" />
-  <img height="180" width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NathuminiJ&layout=compact&theme=tokyonight&hide_border=true&hide_title=true" />
-</div>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=NathuminiJ&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" alt="GitHub Statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NathuminiJ&layout=compact&theme=tokyonight&hide_border=true&hide_title=true" alt="Top Languages" />
 
 <br/>
 
-<div align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=NathuminiJ&theme=tokyonight&hide_border=true&card_width=600" />
+<img width="60%" src="https://streak-stats.demolab.com?user=NathuminiJ&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
 ---
 
-📈 Contribution Activity
+## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NathuminiJ&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NathuminiJ&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub Contribution Activity Graph" />
+
 </div>
 
 ---
